@@ -1,0 +1,7 @@
+{
+  "name": "pex-responsive-layout",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": { "build:css": "lessc css/style.less css/style.css" },
+  "devDependencies": { "less": "^4.2.0" }
+}
